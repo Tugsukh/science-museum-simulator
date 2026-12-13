@@ -1,0 +1,5 @@
+[["view", 1110, 1025, 0, -90, 0], ["menu", true], ["cat", "physics"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/d_menu.png", 60],
+ ["menu", false], ["hud", true], ["view", 480, 808, 0, 90, 0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/d_hud.png", 30],
+ ["hud", false], ["roofmode", "deck"], ["view", 600, 1480, 0.85, -125, 0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/d_deck.png", 40],
+ ["tod", "day"], ["view", 300, 2600, 6.0, -52, -14], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/d_deck_day.png", 40],
+ ["roofmode", "planetarium"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/d_plan_day.png", 40]]

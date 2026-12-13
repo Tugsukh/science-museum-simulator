@@ -1,0 +1,13 @@
+[["hud", true], ["unturn"], ["waits", 1.5],
+ ["view", 392, 780, 0, 180, -8], ["wait", 10], ["use", "wind_tunnel", 3], ["waits", 2.5], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d01.png", 3], ["use", "wind_tunnel", 1],
+ ["view", 1540, 1010, 0, -135, 2], ["wait", 10], ["use", "m_saturn_v", 1], ["waits", 5.0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d02.png", 3], ["use", "m_saturn_v", 1],
+ ["view", 1470, 1040, 0, 0, -32], ["wait", 10], ["use", "gravity_well", 1], ["waits", 1.5], ["use", "gravity_well", 1], ["waits", 1.5], ["use", "gravity_well", 1], ["waits", 2.0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d03.png", 3],
+ ["view", 840, 259, 0, 90, -15], ["wait", 10], ["use", "meteorite", 1], ["waits", 2.5], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d04.png", 3], ["use", "meteorite", 2],
+ ["view", 1590, 1005, 0, -90, -15], ["wait", 10], ["use", "newton_cradle", 2], ["waits", 0.75], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d05.png", 2], ["waits", 0.6], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d06.png", 2],
+ ["view", 300, 1900, 0.85, 90, 0], ["wait", 10], ["use", "m_lunar_module", 1], ["waits", 4.5], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d07.png", 3], ["use", "m_lunar_module", 1],
+ ["view", 340, 855, 0, 90, 0], ["wait", 10], ["use", "tesla_coil", 2], ["waits", 2.0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d08.png", 3], ["use", "tesla_coil", 1],
+ ["view", 1380, 380, 0, 90, -5], ["wait", 10], ["use", "m_robonaut", 1], ["waits", 1.2], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d09.png", 3], ["use", "m_robonaut", 1],
+ ["view", 500, 1905, 0.85, 90, 0], ["wait", 10], ["use", "m_astronaut", 1], ["waits", 3.5], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d10.png", 3], ["use", "m_astronaut", 1],
+ ["view", 1500, 660, 0, 0, -10], ["wait", 10], ["use", "quantum_levitation", 1], ["waits", 2.5], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d11.png", 3], ["use", "quantum_levitation", 3],
+ ["view", 430, 1060, 0, 90, -18], ["wait", 10], ["use", "cloud_chamber", 1], ["waits", 2.5], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/d12.png", 3], ["use", "cloud_chamber", 3],
+ ["wait", 30], ["fps", "end"]]

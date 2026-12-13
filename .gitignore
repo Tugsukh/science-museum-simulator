@@ -1,0 +1,10 @@
+# Godot's own cache and the engine binary (download Godot 4.8 instead)
+project/.godot/
+tools/godot/
+# test screenshots
+shots/
+shots3/
+shots4/*
+!shots4/preview/
+shots4/preview/*.png
+build/

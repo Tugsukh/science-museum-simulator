@@ -1,0 +1,7 @@
+[["hud", false],
+ ["view", 1100, 960, 0, -90, 0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots3/q1.png", 60], ["fps", "hall east"],
+ ["view", 490, 790, 0, 85, 0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots3/q2.png", 30],
+ ["view", 640, 430, 0, 0, 6], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots3/q3.png", 30],
+ ["view", 265, 2110, 0.85, 0, 2], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots3/q4.png", 30],
+ ["view", 1500, 2050, 0.85, 50, 10], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots3/q5.png", 30],
+ ["view", 1590, 650, 0, 0, 0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots3/q6.png", 30]]

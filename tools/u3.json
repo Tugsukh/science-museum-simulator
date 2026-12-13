@@ -1,0 +1,9 @@
+[["hud", true],
+ ["view", 290, 716, 0, 90, 0], ["wait", 20], ["usekey"], ["usekey"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a1.png", 40],
+ ["view", 880, 262, 0, 0, -18], ["wait", 10], ["usekey"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a2.png", 40],
+ ["view", 850, 1150, 0, 90, -28], ["wait", 10], ["usekey"], ["usekey"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a3.png", 40],
+ ["view", 250, 1575, 0.85, 0, 0], ["wait", 10], ["usekey"], ["usekey"], ["usekey"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a4.png", 40], ["usekey"], ["usekey"],
+ ["view", 1618, 292, 0, 0, -22], ["wait", 10], ["usekey"], ["usekey"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a5.png", 40], ["usekey"], ["usekey"],
+ ["view", 1075, 1865, 0.85, -90, -8], ["wait", 10], ["usekey"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a6.png", 60],
+ ["view", 1000, 1700, 0.85, -130, 38], ["sit", true], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a7.png", 90],
+ ["sit", false], ["view", 330, 860, 0, 90, 0], ["wait", 10], ["usekey"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots4/a8.png", 40]]

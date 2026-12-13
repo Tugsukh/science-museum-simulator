@@ -1,0 +1,32 @@
+Real 3D models used in the catalogue (prepared with tools/prepare_models.py)
+
+== NASA models ==
+astronaut.glb: "3D Models/Astronaut/Astronaut.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+emu_suit.glb: "3D Models/Extravehicular Mobility Unit/Extravehicular Mobility Unit.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+hubble.glb: "3D Models/Hubble Space Telescope (A)/Hubble Space Telescope (A).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+jwst.glb: "3D Models/James Webb Space Telescope (B)/James Webb Space Telescope (B).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+iss.glb: "3D Models/International Space Station (ISS) (B)/International Space Station (ISS) (B).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+saturn_v.glb: "3D Models/Saturn V/Saturn V.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+shuttle.glb: "3D Models/Space Shuttle (A)/Space Shuttle (A).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+lunar_module.glb: "3D Models/Apollo Lunar Module/Apollo Lunar Module.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+voyager.glb: "3D Models/Voyager Probe (B)/Voyager Probe (B).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+perseverance.glb: "3D Models/Mars 2020 Perseverance Rover/Mars 2020 Perseverance Rover.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+ingenuity.glb: "3D Models/Ingenuity Mars Helicopter/Ingenuity Mars Helicopter.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+cassini.glb: "3D Models/Cassini-Huygens (A)/Cassini-Huygens (A).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+juno.glb: "3D Models/Juno (B)/Juno (B).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+parker.glb: "3D Models/Parker Solar Probe/Parker Solar Probe.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+robonaut.glb: "3D Models/Robonaut 2/Robonaut 2.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+bennu.glb: "3D Models/1999 RQ36 asteroid/1999 RQ36 asteroid.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+crab_nebula.glb: "3D Printing/Crab Nebula/Crab Nebula.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+viking.glb: "3D Models/Viking Lander/Viking Lander.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+pioneer.glb: "3D Models/Pioneer 10/Pioneer 10.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+gemini.glb: "3D Models/Gemini/Gemini.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+mercury_suit.glb: "3D Models/Mercury Spacesuit/Mercury Spacesuit.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+skylab.glb: "3D Models/Skylab/Skylab.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+dsn_dish.glb: "3D Models/70-meter Dish/70 meter dish.glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+mms.glb: "3D Models/Magnetospheric Multiscale (MMS) (A)/Magnetospheric Multiscale (MMS) (A).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+curiosity_like_mer.glb: "3D Models/Mars Exploration Rover - Opportunity (MER-B)/Mars Exploration Rover - Opportunity (MER-B).glb" from NASA 3D Resources (github.com/nasa/NASA-3D-Resources), NASA media usage guidelines (public domain)
+
+== Smithsonian models ==
+triceratops.glb: Triceratops horridus Marsh, 1889 (USNM V 4842), Smithsonian National Museum of Natural History, Smithsonian Open Access, CC0. http://n2t.net/ark:/65665/305d36697-5158-4947-8d0b-521db04bae9b
+mammoth.glb: Mammuthus primigenius (Blumbach), Smithsonian National Museum of Natural History, Smithsonian Open Access, CC0. http://n2t.net/ark:/65665/3a0f8f423-9320-45fc-93c0-6f5cabd957bf

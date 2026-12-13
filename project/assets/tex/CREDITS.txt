@@ -1,0 +1,11 @@
+wood: "laminate_floor_02" from Poly Haven (polyhaven.com/a/laminate_floor_02), CC0
+concrete: "concrete_floor_02" from Poly Haven (polyhaven.com/a/concrete_floor_02), CC0
+sand: "sand_01" from Poly Haven (polyhaven.com/a/sand_01), CC0
+sandstone: "sandstone_cracks" from Poly Haven (polyhaven.com/a/sandstone_cracks), CC0
+rock: "rock_wall_08" from Poly Haven (polyhaven.com/a/rock_wall_08), CC0
+metal: "metal_plate" from Poly Haven (polyhaven.com/a/metal_plate), CC0
+tiles: "large_floor_tiles_02" from Poly Haven (polyhaven.com/a/large_floor_tiles_02), CC0
+granite: "granite_tile" from Poly Haven (polyhaven.com/a/granite_tile), CC0
+plaster: "painted_plaster_wall" from Poly Haven (polyhaven.com/a/painted_plaster_wall), CC0
+carpet: "dirty_carpet" from Poly Haven (polyhaven.com/a/dirty_carpet), CC0
+ice: "snow_02" from Poly Haven (polyhaven.com/a/snow_02), CC0

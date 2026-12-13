@@ -1,0 +1,6 @@
+[["hud", false],
+ ["view", -330, 3050, 13, -45, -24], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/e_air.png", 60],
+ ["view", 1180, 2150, 0.35, 0, 38], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/e_dome_north.png", 30],
+ ["view", 1500, 2050, 0.85, 50, 10], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/e_dome_seats.png", 30],
+ ["tod", "day"], ["view", 300, 1720, 0.85, -140, 0], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/e_day.png", 40],
+ ["tod", "dusk"], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/e_dusk.png", 40]]

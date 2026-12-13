@@ -1,0 +1,1 @@
+[["hud", true], ["use", "tesla_coil", 1], ["use", "van_de_graaff", 2], ["use", "geode", 1], ["use", "server_rack", 1], ["use", "m_saturn_v", 1], ["wait", 200], ["fps", "five in use"]]

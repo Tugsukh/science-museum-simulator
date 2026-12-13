@@ -1,0 +1,154 @@
+[
+ {
+  "file": "aldrin",
+  "en": "Astronaut on the Moon, Apollo 11 (1969)",
+  "mn": "Саран дээрх сансрын нисгэгч, «Аполлон-11» (1969)",
+  "credit": "NASA",
+  "w": 1400,
+  "h": 1366
+ },
+ {
+  "file": "bootprint",
+  "en": "Bootprint on the Moon, Apollo 11 (1969)",
+  "mn": "Саран дээрх гутлын мөр, «Аполлон-11» (1969)",
+  "credit": "NASA",
+  "w": 1394,
+  "h": 1400
+ },
+ {
+  "file": "earthrise",
+  "en": "Earthrise over the Moon",
+  "mn": "Сарны дээгүүр мандах Дэлхий",
+  "credit": "NASA/Goddard/Arizona State University",
+  "w": 952,
+  "h": 952
+ },
+ {
+  "file": "blue_marble",
+  "en": "Earth, the Blue Marble",
+  "mn": "Дэлхий, «Хөх бөмбөлөг»",
+  "credit": "NASA/NOAA/GSFC/Suomi NPP",
+  "w": 1400,
+  "h": 1400
+ },
+ {
+  "file": "pale_blue_dot",
+  "en": "Pale Blue Dot: Earth from 6 billion km (Voyager 1)",
+  "mn": "«Бүдэг хөх цэг»: 6 тэрбум км-ээс харсан Дэлхий",
+  "credit": "NASA/JPL-Caltech",
+  "w": 1400,
+  "h": 1384
+ },
+ {
+  "file": "aurora",
+  "en": "Aurora seen from the space station",
+  "mn": "Сансрын станцаас харсан туйлын туяа",
+  "credit": "NASA",
+  "w": 1400,
+  "h": 934
+ },
+ {
+  "file": "solar_flare",
+  "en": "Solar flare",
+  "mn": "Нарны дэлбэрэлт",
+  "credit": "NASA/GSFC/SDO",
+  "w": 946,
+  "h": 946
+ },
+ {
+  "file": "jupiter",
+  "en": "Jupiter (Juno probe)",
+  "mn": "Бархасбадь («Жуно» зонд)",
+  "credit": "NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill",
+  "w": 1400,
+  "h": 1400
+ },
+ {
+  "file": "saturn",
+  "en": "Saturn lit from behind (Cassini probe)",
+  "mn": "Ар талаасаа гэрэлтсэн Санчир («Кассини» зонд)",
+  "credit": "NASA/JPL-Caltech/Space Science Institute",
+  "w": 1400,
+  "h": 652
+ },
+ {
+  "file": "pluto",
+  "en": "Pluto (New Horizons probe)",
+  "mn": "Плутон («Нью Хорайзонс» зонд)",
+  "credit": "NASA/JHUAPL/SwRI",
+  "w": 1400,
+  "h": 1400
+ },
+ {
+  "file": "mars_selfie",
+  "en": "Perseverance and Ingenuity on Mars",
+  "mn": "Ангараг дээрх «Персеверанс» ба «Инженьюити»",
+  "credit": "NASA/JPL-Caltech/MSSS",
+  "w": 1400,
+  "h": 1030
+ },
+ {
+  "file": "cosmic_cliffs",
+  "en": "Cosmic Cliffs, Carina Nebula (Webb telescope)",
+  "mn": "«Сансрын хадан цохио», Карина мананцар («Уэбб» дуран)",
+  "credit": "NASA, ESA, CSA, STScI",
+  "w": 1400,
+  "h": 810
+ },
+ {
+  "file": "southern_ring",
+  "en": "Southern Ring Nebula (Webb telescope)",
+  "mn": "Өмнөд цагираг мананцар («Уэбб» дуран)",
+  "credit": "NASA, ESA, CSA, STScI",
+  "w": 1400,
+  "h": 648
+ },
+ {
+  "file": "pillars",
+  "en": "Pillars of Creation (Hubble telescope)",
+  "mn": "«Бүтээлийн баганууд» («Хаббл» дуран)",
+  "credit": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+  "w": 1400,
+  "h": 1312
+ },
+ {
+  "file": "crab",
+  "en": "Crab Nebula (Hubble telescope)",
+  "mn": "Хавч мананцар («Хаббл» дуран)",
+  "credit": "NASA/ESA/JPL/Arizona State Univ.",
+  "w": 1400,
+  "h": 1400
+ },
+ {
+  "file": "horsehead",
+  "en": "Horsehead Nebula (Hubble telescope)",
+  "mn": "Морин толгой мананцар («Хаббл» дуран)",
+  "credit": "NASA, NOAO, ESA and the Hubble Heritage Team (STScI/AURA)",
+  "w": 853,
+  "h": 620
+ },
+ {
+  "file": "helix",
+  "en": "Helix Nebula",
+  "mn": "Хеликс мананцар",
+  "credit": "NASA/JPL-Caltech",
+  "w": 1400,
+  "h": 1400
+ },
+ {
+  "file": "andromeda",
+  "en": "Andromeda galaxy",
+  "mn": "Андромедын галактик",
+  "credit": "NASA/JPL-Caltech",
+  "w": 1400,
+  "h": 1400
+ },
+ {
+  "file": "whirlpool",
+  "en": "Whirlpool Galaxy (Hubble telescope)",
+  "mn": "Эргүүлэг галактик («Хаббл» дуран)",
+  "credit": "NASA and the Hubble Heritage Team (STScI/AURA)",
+  "w": 648,
+  "h": 809
+ }
+]

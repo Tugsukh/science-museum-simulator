@@ -1,0 +1,7 @@
+[["hud", false],
+ ["view", 760, 1663, 0.85, -116, 14], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/b_dome_enter.png", 60],
+ ["view", 1180, 2150, 0.35, 0, 38], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/b_dome_north.png", 30],
+ ["view", 1180, 1560, 0.35, 180, 30], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/b_dome_south.png", 30],
+ ["view", 1180, 2190, 0.85, 0, 4], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/b_dome_seats.png", 30],
+ ["view", 430, 1500, 0.85, -116, 8], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/b_dome_porch.png", 30],
+ ["view", 300, 2600, 9.0, -52, -20], ["shot", "C:/Users/hh992/Downloads/science museums 3d space/simulator_v4/shots/b_dome_air.png", 30]]

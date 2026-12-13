@@ -1,0 +1,148 @@
+SCIENCE MUSEUM SIMULATOR (version 4)
+====================================
+
+START
+  Double-click "Start Museum V4.bat" in this folder. It opens full screen.
+  To leave: press Tab, then click "Гарах · Quit" (or press Alt+F4).
+  Versions 1 and 2 are still in the "simulator" and "simulator_v2" folders next to this one, unchanged.
+
+WALKING
+  W A S D      walk
+  Mouse        look around
+  Shift        run
+  Space        jump
+  N            fly mode on / off (pass over everything, good for a bird's-eye look)
+  F            torch on / off
+  T            time of day outside: night, dusk, day
+  F11          full screen on / off
+  F5           save a screenshot
+
+JUMP STRAIGHT TO A PLACE (new)
+  1  Entrance and stairs          6  Robot lab
+  2  Energy hall (the gym)        7  Life lab
+  3  Dark sky room                8  Main hall
+  4  Dinosaur bay                 9  Rooftop
+  5  Deep Earth room              0  Inside the planetarium
+
+ROOFTOP (new)
+  P            switch the rooftop between the planetarium and the open sky deck
+               (the menu has the same button: "Дээвэр · Rooftop")
+  The way up on foot: main hall, passage in the south-west corner, steps, door to the roof.
+  In the planetarium, sit anywhere and look up. The sky is the real sky over Ulaanbaatar on a
+  winter evening. It turns around the North Star once every five minutes, with the Big Dipper
+  (Долоон бурхан), Orion's Belt (Гурван марал), the Pleiades (Мичид) and the Milky Way
+  (Тэнгэрийн заадас) named in Mongolian and English.
+  East side of the rooftop: the planet walk. The Sun is a 1.39 m ball and every planet is shown
+  at its true size on the same scale (1 to 1,000,000,000). Each post says how far away the planet
+  would really stand at that scale.
+
+CHANGING THE MUSEUM
+  Tab          open or close the menu
+  [  and  ]    switch the scene of the room you are standing in (25 scenes)
+  In the menu: pick a scene for one room or for all rooms, and pick exhibits,
+               photographs, decorations and lights from the tabs (about 150 things in total).
+  Left click   put the chosen thing down (things marked for walls go on walls, hanging ones on the ceiling)
+  Ctrl + click keep placing the same thing
+  Q, R, wheel  turn it before placing
+  Right click  cancel
+  E or click   USE the exhibit you are looking at (run the experiment). Press again for the next step.
+  G            pick up the exhibit you are looking at and move it
+  X            remove the exhibit you are looking at
+  M            sound on / off
+
+  Your museum is saved automatically. The menu also has a button to go back to the starting museum.
+
+WHAT IS NEW IN VERSION 4 (every exhibit is an experiment)
+  Look at any exhibit. Its name and what you can do appear under the crosshair.
+  Press E (or click) to do it. Things now happen in front of you: numbers count up, sounds rise
+  and fall, sparks, smoke and dust fly, the floor shakes, objects lift off, drive and float.
+  A panel says what happened and why, in Mongolian and English. Press E again for the next step.
+  Every exhibit does something of its own. Some things to try:
+    Chladni plate             play 260, 820 and 1700 Hz: the tone glides, the wave on the little screen
+                              gets tighter and the sand jumps to a new pattern
+    Tesla coil                turn the voltage up, or let the lightning play a tune
+    Van de Graaff generator   charge it to 400 kV, then bring the grounded ball close: bang
+    Wind tunnel               start the wind, tilt the wing, then tilt it too far and watch it stall
+    Seismograph               jump, jump together, or set off a magnitude 6 earthquake (the floor shakes)
+    Newton's cradle           lift one, two or three balls
+    Gravity well              roll in glowing balls and watch them spiral faster towards the centre
+    Black hole                feed it a star
+    Periodic table            light up one family of elements at a time
+    Cloud chamber             slide in an alpha or beta source and listen to the counter
+    Superconductor track      pour liquid nitrogen (down to -196 C), push the puck, stop it in mid-air
+    Planet walk posts         send a flash of light from the Sun post and see how long it takes
+    Planets                   speed up the day, or drop a meteorite on them
+    Meteorite                 send it through the atmosphere (1600 C), test it with a magnet
+    Saturn V, shuttle, rocket countdown, ignition and a short lift-off on the flame
+    Ingenuity helicopter      spins up, takes off, turns and lands
+    Mars rovers               drive forward, fire the laser at a rock, grind into a rock
+    Lunar module              lands on the Moon in a cloud of dust
+    Hubble, Voyager           take a picture and see it full screen; Voyager also plays the Golden Record
+    Astronaut                 switch off gravity
+    Triceratops, mammoth      make it walk (the ground shakes), bring back the ice age
+    Crystals, geode, minerals grow them, ultraviolet lamp, Geiger counter
+    Aquarium, terrarium       feed the fish, air pump, make it rain
+    Atom, DNA, brain          spectral lines, read the genetic code, brain waves awake and asleep
+    Photos on the walls       look closer (full screen)
+    Lamps and neon signs      change the colour
+    Telescopes                look through the eyepiece: Moon, Jupiter, Saturn, Mars
+    Microscope bench          onion cells, blood cells and salt crystals
+    Planetarium projector     time lapse of the night, freeze the sky, hide the names and lines
+    Planetarium seats, benches   sit down (walk away to stand up)
+  An experiment moves only the object, never its stand, and the object returns to its place
+  afterwards. The turntable of the first version 4 is gone. If your saved museum still had exhibits
+  that were left turned, they are put back in their original direction the first time you start.
+  146 of the 151 kinds of exhibit have an experiment. The 5 without are furniture (rope barrier,
+  glass case, plinth, partition, arch).
+  Moving an exhibit is the G key (it was E). M switches the sound on and off.
+
+WHAT WAS NEW IN VERSION 3 (the photorealism pass)
+  22 sets of real scanned surfaces from Poly Haven (free, CC0) at twice the earlier sharpness:
+  wood, concrete, stone, plaster, asphalt on the rooftop, walnut on the cabinets, black marble
+  on the plinths, velvet on the planetarium seats, terrazzo, marble and rubber floors.
+  Every painted, plastic and metal part now has a fine surface relief and uneven gloss, the way
+  real objects do, and the dark walls show the relief of painted plaster.
+  Each room is mirrored in its own glossy floors, glass and metal. Lamp shadows have soft edges.
+  The picture has slightly darker corners and a very fine grain, like a camera.
+  Four new room scenes: Terrazzo gallery, Marble hall, Walnut room, Concrete workshop.
+  The space rooms have polished stone floors instead of plain black.
+
+WHAT WAS NEW IN VERSION 2
+  Real size. The floor is about 21.6 x 14.7 m with 3.5 m ceilings, worked out from your video.
+  The rooftop is about 32 x 17 m plus a strip along the east side. How this was measured and how
+  sure it is (about 12 % either way) is written in "plan\SIZE_MEASUREMENT.md". One tape
+  measurement of any wall would make it exact.
+
+  A measured layout. "plan\LAYOUT_MAP.png" is the top-down map: every exhibit with its real
+  footprint and number, the visitor route, a 1 m grid and a list of all pieces by room.
+
+  29 new exhibits and 2 rebuilt ones, all of them things that exist in real science museums:
+    Cloud chamber (particle trails)        Superconductor levitation track (quantum locking)
+    Tornado vortex                         Wind tunnel with smoke lines
+    Terrella (aurora sphere)               Ferrofluid display
+    Tesla coil in a Faraday cage (rebuilt) Seismograph with drum recorder
+    Pendulum wave                          Chladni plate (sound patterns)
+    Gravity well                           Jacob's ladder (climbing arc)
+    Plasma wall                            Periodic table wall (Cu, Mo, Au of Mongolia marked)
+    Hologram anatomy table                 Fossil dig site
+    Observatory telescope                  Armillary sphere
+    Weather station                        Mongolian sky panel
+    J. Gürragchaa panel                    Planet walk: the Sun and eight planet posts
+  The Foucault pendulum (rebuilt) now hangs from the real ceiling height and turns at the true rate for
+  Ulaanbaatar (11.1 degrees per hour).
+
+  The big simple models from version 1 (the giant DNA spiral, cell, brain, atom) are no longer
+  in the starting museum. They are still in the menu if you want one.
+
+WHAT IS REAL
+  25 spacecraft, robots and suits are real NASA 3D models.
+  The Triceratops and the woolly mammoth are real fossil scans from the Smithsonian.
+  The 19 framed photographs are real NASA pictures (Apollo, Hubble, Webb, Juno, Cassini and others).
+  The planetarium sky is a real star map (Solar System Scope, CC BY 4.0) with the brightest stars
+  placed from their catalogue positions.
+  Everything else is built by code. All sources and licences are listed in the CREDITS.txt files
+  inside "project\assets".
+
+SPEED
+  On this PC (RTX 3050) version 3 runs at about 55 frames per second in the heaviest room and up to 100 elsewhere, on the highest quality.
+  If it ever feels slow, open the menu and click "Чанар · Quality" to step down.

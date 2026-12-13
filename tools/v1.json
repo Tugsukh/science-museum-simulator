@@ -1,0 +1,1 @@
+[["wait", 60], ["timescale", 30], ["useall", false, true, 6], ["timescale", 1], ["wait", 30], ["fps", "after"]]

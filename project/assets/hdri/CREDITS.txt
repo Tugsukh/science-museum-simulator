@@ -1,0 +1,3 @@
+day: "kloofendal_48d_partly_cloudy_puresky" from Poly Haven (polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), CC0
+dusk: "belfast_sunset_puresky" from Poly Haven (polyhaven.com/a/belfast_sunset_puresky), CC0
+night: "rogland_clear_night" from Poly Haven (polyhaven.com/a/rogland_clear_night), CC0
