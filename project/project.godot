@@ -12,6 +12,7 @@ config/features=PackedStringArray("4.8", "Forward Plus")
 window/size/viewport_width=1600
 window/size/viewport_height=900
 window/vsync/vsync_mode=1
+window/size/mode.template=3
 
 [rendering]
 

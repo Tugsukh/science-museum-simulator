@@ -185,7 +185,9 @@ static func add_detail(mt: StandardMaterial3D, rough: float, metal: float, scale
 static func real(path: String) -> String:
 	if not path.begins_with("res://") or OS.has_feature("editor"): return ProjectSettings.globalize_path(path)
 	var base := OS.get_executable_path().get_base_dir()
-	if OS.get_name() == "macOS": base = base.path_join("../Resources")
+	if OS.get_name() == "macOS":      # inside the app, or in the folder that holds the app
+		base = base.path_join("../Resources").simplify_path()
+		if not DirAccess.dir_exists_absolute(base.path_join("assets")): base = base.path_join("../../..").simplify_path()
 	return base.path_join(path.trim_prefix("res://"))
 
 static func load_tex(path: String, srgb: bool) -> Texture2D:
