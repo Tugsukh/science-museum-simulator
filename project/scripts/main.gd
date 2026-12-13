@@ -274,8 +274,8 @@ func set_tod(t: String) -> void:
 	if not pano.has(t):
 		var tex: Texture2D = null
 		var path := "res://assets/hdri/%s.hdr" % t
-		if FileAccess.file_exists(path):
-			var img := Image.load_from_file(ProjectSettings.globalize_path(path))
+		if FileAccess.file_exists(Mats.real(path)):
+			var img := Image.load_from_file(Mats.real(path))
 			if img: tex = ImageTexture.create_from_image(img)
 		pano[t] = tex
 	if pano[t]:

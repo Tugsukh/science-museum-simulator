@@ -1,4 +1,5 @@
 extends CanvasLayer
+const Mats := preload("res://scripts/mats.gd")
 # Heads-up display and the Tab menu (scene picker on the left, catalogue on the right).
 
 const Themes = preload("res://scripts/themes.gd")
@@ -216,8 +217,8 @@ func _tile(e: Array) -> Button:
 func _thumb(path: String) -> Texture2D:
 	if thumbs.has(path): return thumbs[path]
 	var tex: Texture2D = null
-	if FileAccess.file_exists(path):
-		var img := Image.load_from_file(ProjectSettings.globalize_path(path))
+	if FileAccess.file_exists(Mats.real(path)):
+		var img := Image.load_from_file(Mats.real(path))
 		if img:
 			img.generate_mipmaps()
 			tex = ImageTexture.create_from_image(img)

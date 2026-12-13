@@ -180,12 +180,20 @@ static func add_detail(mt: StandardMaterial3D, rough: float, metal: float, scale
 	mt.roughness_texture = detail_tex("smudge")
 	mt.roughness = minf(1.0, rough * 1.12)
 
+# Where a file of the project really is on disk. In the ready-to-run apps the assets folder lies beside the
+# program (Windows) or inside the app's Resources folder (Mac).
+static func real(path: String) -> String:
+	if not path.begins_with("res://") or OS.has_feature("editor"): return ProjectSettings.globalize_path(path)
+	var base := OS.get_executable_path().get_base_dir()
+	if OS.get_name() == "macOS": base = base.path_join("../Resources")
+	return base.path_join(path.trim_prefix("res://"))
+
 static func load_tex(path: String, srgb: bool) -> Texture2D:
 	if tex_cache.has(path):
 		return tex_cache[path]
 	var t: Texture2D = null
-	if FileAccess.file_exists(path):
-		var img := Image.load_from_file(ProjectSettings.globalize_path(path))
+	if FileAccess.file_exists(real(path)):
+		var img := Image.load_from_file(real(path))
 		if img:
 			img.generate_mipmaps()
 			t = ImageTexture.create_from_image(img)

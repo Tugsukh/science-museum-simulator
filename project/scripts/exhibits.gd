@@ -141,12 +141,12 @@ func _init() -> void:
 		if FOOT.has(r2[0]): r2.append(FOOT[r2[0]])
 		catalog.append(r2)
 	var mp := "res://assets/models/manifest.json"
-	if manifest.is_empty() and FileAccess.file_exists(mp):
-		var d = JSON.parse_string(FileAccess.get_file_as_string(mp))
+	if manifest.is_empty() and FileAccess.file_exists(Mats.real(mp)):
+		var d = JSON.parse_string(FileAccess.get_file_as_string(Mats.real(mp)))
 		if typeof(d) == TYPE_DICTIONARY: manifest = d
 	for md in MODELS:
 		var file: String = md[4]
-		if not manifest.has(file) or not FileAccess.file_exists("res://assets/models/%s.glb" % file): continue
+		if not manifest.has(file) or not FileAccess.file_exists(Mats.real("res://assets/models/%s.glb" % file)): continue
 		var sz: Array = manifest[file]["size"]
 		var sx: float = sz[0]
 		var h: float = sz[1]
@@ -168,8 +168,8 @@ func _init() -> void:
 
 	# real NASA photographs as framed wall pictures (assets/pictures, credits in the manifest)
 	var pp := "res://assets/pictures/manifest.json"
-	if FileAccess.file_exists(pp):
-		var pd = JSON.parse_string(FileAccess.get_file_as_string(pp))
+	if FileAccess.file_exists(Mats.real(pp)):
+		var pd = JSON.parse_string(FileAccess.get_file_as_string(Mats.real(pp)))
 		if typeof(pd) == TYPE_ARRAY:
 			for r in pd:
 				var asp: float = float(r["w"]) / float(r["h"])
@@ -379,7 +379,7 @@ func load_model(file: String) -> Node3D:
 		var scene: Node3D = null
 		var doc := GLTFDocument.new()
 		var st := GLTFState.new()
-		if doc.append_from_file(ProjectSettings.globalize_path("res://assets/models/%s.glb" % file), st) == OK:
+		if doc.append_from_file(Mats.real("res://assets/models/%s.glb" % file), st) == OK:
 			scene = doc.generate_scene(st) as Node3D
 		if scene:
 			var plain := Mats.solid(Color(0.74, 0.75, 0.78), 0.4, 0.7)
